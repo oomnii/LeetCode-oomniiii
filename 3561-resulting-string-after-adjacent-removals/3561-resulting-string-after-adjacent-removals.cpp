@@ -1,20 +1,25 @@
 class Solution {
 public:
     string resultingString(string s) {
-        string st = "";
-
-        for(char c : s) {
-            if(!st.empty() &&
-               (abs(st.back() - c) == 1 ||
-                abs(st.back() - c) == 25)) {
-
-                st.pop_back();
-            }
-            else {
-                st.push_back(c);
+        stack<char> st;
+        for(auto &ch:s){
+            if(st.empty()) st.push(ch);
+            else{
+                char front = st.top();
+                if(abs(front-ch)==1 || (front=='a' && ch=='z') || (front=='z' && ch=='a')){
+                    st.pop();
+                }
+                else{
+                    st.push(ch);
+                }
             }
         }
-
-        return st;
+        string ans = "";
+        while(!st.empty()){
+            ans += st.top();
+            st.pop();
+        }
+        reverse(ans.begin(),ans.end());
+        return ans;
     }
 };
