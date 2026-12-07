@@ -105,6 +105,7 @@
 | [1510-stone-game-iv](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1872-stone-game-viii](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1872-stone-game-viii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/oomnii/LeetCode-oomniiii/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/oomnii/LeetCode-oomniiii/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -160,6 +161,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -352,6 +354,7 @@
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1386-cinema-seat-allocation](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1386-cinema-seat-allocation) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
