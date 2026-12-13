@@ -294,6 +294,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0049-group-anagrams) |
+| [0146-lru-cache](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0146-lru-cache) |
 | [0347-top-k-frequent-elements](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0347-top-k-frequent-elements) |
 | [0567-permutation-in-string](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0567-permutation-in-string) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -456,6 +457,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0002-add-two-numbers) |
 | [0023-merge-k-sorted-lists](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0023-merge-k-sorted-lists) |
+| [0146-lru-cache](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0206-reverse-linked-list) |
 | [1472-design-browser-history](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1472-design-browser-history) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
@@ -478,6 +480,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0146-lru-cache) |
 | [0303-range-sum-query-immutable](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0303-range-sum-query-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1357-apply-discount-every-n-orders) |
@@ -485,6 +488,7 @@
 ## Doubly-Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0146-lru-cache) |
 | [1472-design-browser-history](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1472-design-browser-history) |
 ## Data Stream
 |  |
