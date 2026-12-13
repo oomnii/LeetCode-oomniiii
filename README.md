@@ -8,6 +8,7 @@
 | [0001-two-sum](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0048-rotate-image](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0056-merge-intervals) |
@@ -119,6 +120,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0048-rotate-image) |
 | [0079-word-search](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0542-01-matrix) |
@@ -224,6 +226,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0002-add-two-numbers) |
+| [0048-rotate-image](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0048-rotate-image) |
 | [0390-elimination-game](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0390-elimination-game) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
