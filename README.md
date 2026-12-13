@@ -15,6 +15,7 @@
 | [0079-word-search](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0130-surrounded-regions) |
+| [0283-move-zeroes](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0347-top-k-frequent-elements) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -136,6 +137,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0005-longest-palindromic-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0151-reverse-words-in-a-string) |
+| [0283-move-zeroes](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0567-permutation-in-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
