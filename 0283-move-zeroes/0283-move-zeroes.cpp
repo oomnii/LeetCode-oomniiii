@@ -12,7 +12,8 @@ public:
                 i++;
             }
             else if(nums[i]!=0 && last!=-1){
-                swap(nums[i],nums[last]);
+                nums[last] = nums[i];
+                nums[i] = 0;
                 while(last<n && nums[last]!=0) last++;
                 i = last;
             } 
