@@ -21,6 +21,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0486-predict-the-winner) |
+| [0540-single-element-in-a-sorted-array](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0542-01-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0628-maximum-product-of-three-numbers) |
 | [0875-koko-eating-bananas](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0875-koko-eating-bananas) |
@@ -327,6 +328,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0540-single-element-in-a-sorted-array](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0540-single-element-in-a-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1385-find-the-distance-value-between-two-arrays) |
