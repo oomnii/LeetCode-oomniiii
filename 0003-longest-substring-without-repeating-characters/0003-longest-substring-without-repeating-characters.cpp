@@ -12,6 +12,7 @@ public:
                 j++;
             }
             len = max(len,j-i);
+            if(j == n) break;
             while(i<j && s[i]!= s[j]){
                 st.erase(s[i]);
                 i++;
