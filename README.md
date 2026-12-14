@@ -30,6 +30,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1140-stone-game-ii](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1202-smallest-string-with-swaps) |
+| [1222-queens-that-can-attack-the-king](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1222-queens-that-can-attack-the-king) |
 | [1254-number-of-closed-islands](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1267-count-servers-that-communicate) |
@@ -127,6 +128,7 @@
 | [0130-surrounded-regions](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0542-01-matrix) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1222-queens-that-can-attack-the-king](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1222-queens-that-can-attack-the-king) |
 | [1254-number-of-closed-islands](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1267-count-servers-that-communicate) |
@@ -525,6 +527,7 @@
 ## Simulation
 |  |
 | ------- |
+| [1222-queens-that-can-attack-the-king](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1222-queens-that-can-attack-the-king) |
 | [1260-shift-2d-grid](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1260-shift-2d-grid) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/oomnii/LeetCode-oomniiii/tree/master/2295-replace-elements-in-an-array) |
