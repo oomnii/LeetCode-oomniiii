@@ -482,6 +482,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0032-longest-valid-parentheses) |
+| [0155-min-stack](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0155-min-stack) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0856-score-of-parentheses) |
@@ -497,6 +498,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0146-lru-cache) |
+| [0155-min-stack](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0303-range-sum-query-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/oomnii/LeetCode-oomniiii/tree/master/1357-apply-discount-every-n-orders) |
