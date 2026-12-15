@@ -11,6 +11,7 @@
 | [0048-rotate-image](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0056-merge-intervals) |
 | [0079-word-search](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -98,6 +99,7 @@
 | [0005-longest-palindromic-substring](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0032-longest-valid-parentheses) |
+| [0053-maximum-subarray](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0337-house-robber-iii](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0337-house-robber-iii) |
 | [0486-predict-the-winner](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0486-predict-the-winner) |
@@ -643,6 +645,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0053-maximum-subarray) |
 | [0347-top-k-frequent-elements](https://github.com/oomnii/LeetCode-oomniiii/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
 |  |
