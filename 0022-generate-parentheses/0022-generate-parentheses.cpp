@@ -1,53 +1,36 @@
 class Solution {
 public:
     vector<string> ans;
-
-    bool check(string &temp) {
+    bool check(string &s){
         int cnt = 0;
-
-        for(auto &it : temp) {
-            if(it == '(') cnt++;
+        for(auto &it:s){
+            if(it=='(') cnt++;
             else cnt--;
-
-            if(cnt < 0) return false;
+            if(cnt<0) return false;
         }
-
-        return cnt == 0;
+        return true;
     }
-
-    void solve(string &temp, int open, int n) {
-        if(temp.size() == 2*n) {
-            if(check(temp))
-                ans.push_back(temp);
+    void solve(int n ,string s,int open){
+        // base :
+        if(s.size()==2*n){
+            if(check(s)){
+                ans.push_back(s); 
+            }
             return;
         }
-
-        // Do '('
-        if(open < n) {
-            temp += '(';
+        if(open<n){
+            s += '(';
             open++;
-
-            // Explore
-            solve(temp, open, n);
-
-            // Undo
-            temp.pop_back();
+            solve(n,s,open);
+            s.pop_back();
             open--;
         }
-
-        // Do ')'
-        temp += ')';
-
-        // Explore
-        solve(temp, open, n);
-
-        // Undo
-        temp.pop_back();
+        s += ')';
+        solve(n,s,open);
+        s.pop_back();
     }
-
     vector<string> generateParenthesis(int n) {
-        string temp = "";
-        solve(temp, 0, n);
+        solve(n,"",0);
         return ans;
     }
 };
